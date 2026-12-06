@@ -43,7 +43,7 @@ jcleng@github:~$ cat /etc/profile.d/operator.conf
   │  UPTIME    :  coding since 2015  ·  11 yrs in the terminal    │
   │  OS        :  NixOS  ·  Arch  ·  Linux  (daily driver)        │
   │  SHELL     :  zsh  +  tmux  +  nvim                           │
-  │  STACK     :  Shell · PHP · JavaScript · Dockerfile · Python  │
+  │  STACK     :  Shell · PHP · JavaScript · Dockerfile · HTML    │
   │  INTERESTS :  self-hosted · flatpak · homelab · AI agents     │
   │  PHILOSOPHY:  "Automate it, containerize it, self-host it."   │
   └───────────────────────────────────────────────────────────────┘
@@ -62,9 +62,9 @@ jcleng@github:~$ ./stats.sh --all
 
 <!--AUTO:LANGMATRIX-->
 ```text
-  JavaScript   24.4%  █████████████████░░░░░░░░░░░
+  JavaScript   24.3%  █████████████████░░░░░░░░░░░
   Go           16.2%  ███████████░░░░░░░░░░░░░░░░░
-  Vue          15.9%  ███████████░░░░░░░░░░░░░░░░░
+  Vue          15.8%  ███████████░░░░░░░░░░░░░░░░░
   Java         14.2%  ██████████░░░░░░░░░░░░░░░░░░
   C++           8.3%  ██████░░░░░░░░░░░░░░░░░░░░░░
   PHP           6.2%  ████░░░░░░░░░░░░░░░░░░░░░░░░
@@ -111,7 +111,7 @@ jcleng@github:~$ ./stats.sh --all
   2023   502  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇·········
   2024   143  ▇▇▇▇▇▇▇···························
   2025    95  ▇▇▇▇▇·····························
-  2026   682  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇   ← peak
+  2026   686  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇   ← peak
 ```
 <!--/AUTO:YEARLY-->
 
