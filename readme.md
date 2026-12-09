@@ -43,7 +43,7 @@ jcleng@github:~$ cat /etc/profile.d/operator.conf
   │  UPTIME    :  coding since 2015  ·  11 yrs in the terminal    │
   │  OS        :  NixOS  ·  Arch  ·  Linux  (daily driver)        │
   │  SHELL     :  zsh  +  tmux  +  nvim                           │
-  │  STACK     :  Shell · PHP · JavaScript · Dockerfile · HTML    │
+  │  STACK     :  Shell · PHP · JavaScript · Dockerfile · Python  │
   │  INTERESTS :  self-hosted · flatpak · homelab · AI agents     │
   │  PHILOSOPHY:  "Automate it, containerize it, self-host it."   │
   └───────────────────────────────────────────────────────────────┘
@@ -111,7 +111,7 @@ jcleng@github:~$ ./stats.sh --all
   2023   502  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇·········
   2024   143  ▇▇▇▇▇▇▇···························
   2025    95  ▇▇▇▇▇·····························
-  2026   689  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇   ← peak
+  2026   691  ▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇   ← peak
 ```
 <!--/AUTO:YEARLY-->
 
@@ -147,7 +147,7 @@ jcleng@github:~$ ./stats.sh --all
 <!--/AUTO:FEATURED-->
 
 <!--AUTO:REPOCOUNT-->
-<sub>`68` original repositories · `91` stars earned · `13` forks received</sub>
+<sub>`69` original repositories · `91` stars earned · `13` forks received</sub>
 <!--/AUTO:REPOCOUNT-->
 
 </div>
